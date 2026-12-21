@@ -1,6 +1,6 @@
 # Hi, I'm Abhishek 👋
 
-### Software Engineer | Frontend & Full-Stack Development 
+### Software Engineer | Full-Stack Development 
 I'm a Software Engineer with **3+ years of experience** building scalable web applications and developer-focused solutions. I currently work at **adidas**, where I work on frontend systems, application modernization, and engineering productivity.
 
 ### 🚀 What I Work On
